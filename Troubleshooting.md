@@ -6,6 +6,12 @@ To gain further output, run AdwSteamGtk in a terminal with:
 
 `flatpak run io.github.Foldex.AdwSteamGtk`
 
+Output is prefixed and color coded:
+
+- → Normal output
+- ✦ Notification/Warning, but continues running
+- ✖ Error, execution failed
+
 ## Common Errors
 
 ### Install
