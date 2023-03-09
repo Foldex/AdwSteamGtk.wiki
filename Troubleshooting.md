@@ -12,6 +12,10 @@ Output is prefixed and color coded:
 - ✦ Notification/Warning, but continues running
 - ✖ Error, execution failed
 
+## Enable Skin
+
+After Installing, make sure to select the `Adwaita` skin in Steam's Settings under the `Interface` section.
+
 ## Common Errors
 
 ### Install
