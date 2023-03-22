@@ -16,6 +16,14 @@ Output is prefixed and color coded:
 
 After Installing, make sure to select the `Adwaita` skin in Steam's Settings under the `Interface` section.
 
+## Library Theming
+
+As of the [March 15 2023 Update](https://store.steampowered.com/oldnews/191068) the old method of theming the library no longer works.
+
+The installer now has to patch the steam client's files directly in order to theme the library.
+
+This means that a steam client update may reset those files, so try reinstalling if an update makes the library appear unthemed.
+
 ## Common Errors
 
 ### Install
