@@ -24,6 +24,14 @@ The installer now has to patch the steam client's files directly in order to the
 
 This means that a steam client update may reset those files, so try reinstalling if an update makes the library appear unthemed.
 
+## Uninstall
+
+Since the installer patches steam client files directly, simply changing the steam skin will not undo all changes. 
+
+Reinstall with Web theme `None` to unpatch these files.
+
+![image](https://user-images.githubusercontent.com/47908676/235270078-041f7fdb-dc12-402e-ae87-79e07ccbadc7.png)
+
 ## Common Errors
 
 ### Install
