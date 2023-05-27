@@ -12,7 +12,7 @@ Output is prefixed and color coded:
 - ✦ Notification/Warning, but continues running
 - ✖ Error, execution failed
 
-## Enable Skin
+## Enable Skin (Non-Beta)
 
 After Installing, make sure to select the `Adwaita` skin in Steam's Settings under the `Interface` section.
 
@@ -24,13 +24,26 @@ The installer now has to patch the steam client's files directly in order to the
 
 This means that a steam client update may reset those files, so try reinstalling if an update makes the library appear unthemed.
 
+## Custom CSS
+
+Make sure to disable `Custom CSS` while troubleshooting any issues.
+
 ## Uninstall
+
+### Non-Beta
 
 Since the installer patches steam client files directly, simply changing the steam skin will not undo all changes. 
 
 Reinstall with Web theme `None` to unpatch these files.
 
 ![image](https://user-images.githubusercontent.com/47908676/235270078-041f7fdb-dc12-402e-ae87-79e07ccbadc7.png)
+
+### Beta
+
+Beta Client Users can simply make use of the menu option.
+
+![image](https://github.com/Foldex/AdwSteamGtk/assets/47908676/14590c73-42dd-4e44-93fe-4704a580903f)
+
 
 ## Common Errors
 
