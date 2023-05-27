@@ -15,7 +15,7 @@ This allows you to extend the theme with your own Custom CSS.
 
 ### Beta Client
 
-- The Beta Client can no longer inject CSS into pages like the Steam Store. The Libary/Chat/Overlay are fair game however.
+- The Beta Client can no longer inject CSS into pages like the Steam Store. The Library/Chat/Overlay are fair game however.
 
 ## Overriding Theme Colors
 
