@@ -2,7 +2,7 @@ This allows you to extend the theme with your own Custom CSS.
 
 ## Important Notes
 
-### :warning: Potential Breakage :warning:
+### ⚠️ Potential Breakage ⚠️
 
 - It's entirely possible to break the UI by using this feature. Use with care.
 - Keep in mind that the upstream variables have no guarantees, they may change in the future. 
@@ -42,7 +42,7 @@ Here is an example of overriding accent colors:
 - [Non-Beta](https://github.com/tkashkin/Adwaita-for-Steam/blob/master/extras/web/base/_root.css)
 - [Beta](https://github.com/Foldex/Adwaita-for-Steam/blob/beta/web/base/_root.css)
 
-## More Advanced Editing
+## Advanced Editing
 
 To do anything more advanced than editing the predefined variables, you are going to need to find out CSS Classes that Steam Uses for its UI.
  
