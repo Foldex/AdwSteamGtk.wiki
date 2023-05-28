@@ -26,7 +26,15 @@ This means that a steam client update may reset those files, so try reinstalling
 
 ## Custom CSS
 
-Make sure to disable `Custom CSS` while troubleshooting any issues.
+Make sure to read: [Custom CSS](https://github.com/Foldex/AdwSteamGtk/wiki/Custom-CSS)
+
+As the feature can cause breakages, try disabling it while troubleshooting any issues.
+
+### Non-Beta Steam
+
+Custom CSS has limited use in the Stable Steam Client, it is more useful for use with the Beta Client. See: [Here](https://github.com/Foldex/AdwSteamGtk/wiki/Custom-CSS#non-beta-client)
+
+If you don't mind a more manual process outside of the app and still want full control over theming the Stable Steam Client, you can follow: [This](https://github.com/Foldex/AdwSteamGtk/issues/22#issuecomment-1522595967)
 
 ## Uninstall
 
