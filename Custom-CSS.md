@@ -40,4 +40,4 @@ Here is an example of overriding accent colors:
 
 To do anything more advanced than editing the predefined variables, you are going to need to find out CSS Classes that Steam Uses for its UI.
  
-See [Inspecting Steam Classes](https://github.com/Foldex/Adwaita-for-Steam/tree/beta/web#inspecting-steam)
+See [Inspecting Steam Classes](https://github.com/tkashkin/Adwaita-for-Steam/tree/master/web#inspecting-steam)
