@@ -12,17 +12,11 @@ Output is prefixed and color coded:
 - ✦ Notification/Warning, but continues running
 - ✖ Error, execution failed
 
-## Enable Skin (Non-Beta)
+## Steam Updates
 
-After Installing, make sure to select the `Adwaita` skin in Steam's Settings under the `Interface` section.
+The installer patches the steam client's files directly in order to theme the interface.
 
-## Library Theming
-
-As of the [March 15 2023 Update](https://store.steampowered.com/oldnews/191068) the old method of theming the library no longer works.
-
-The installer now has to patch the steam client's files directly in order to theme the library.
-
-This means that a steam client update may reset those files, so try reinstalling if an update makes the library appear unthemed.
+This means that a steam client update may reset these files, so try reinstalling if an update makes Steam appear unthemed.
 
 ## Custom CSS
 
@@ -30,28 +24,11 @@ Make sure to read: [Custom CSS](https://github.com/Foldex/AdwSteamGtk/wiki/Custo
 
 As the feature can cause breakages, try disabling it while troubleshooting any issues.
 
-### Non-Beta Steam
-
-Custom CSS has limited use in the Stable Steam Client, it is more useful for use with the Beta Client. See: [Here](https://github.com/Foldex/AdwSteamGtk/wiki/Custom-CSS#non-beta-client)
-
-If you don't mind a more manual process outside of the app and still want full control over theming the Stable Steam Client, you can follow: [This](https://github.com/Foldex/AdwSteamGtk/issues/22#issuecomment-1522595967)
-
 ## Uninstall
 
-### Non-Beta
-
-Since the installer patches steam client files directly, simply changing the steam skin will not undo all changes. 
-
-Reinstall with Web theme `None` to unpatch these files.
-
-![image](https://user-images.githubusercontent.com/47908676/235270078-041f7fdb-dc12-402e-ae87-79e07ccbadc7.png)
-
-### Beta
-
-Beta Client Users can simply make use of the menu option.
+Use the provided menu option
 
 ![image](https://github.com/Foldex/AdwSteamGtk/assets/47908676/14590c73-42dd-4e44-93fe-4704a580903f)
-
 
 ## Common Errors
 
