@@ -8,14 +8,9 @@ This allows you to extend the theme with your own Custom CSS.
 - Keep in mind that the upstream variables have no guarantees, they may change in the future. 
 - Make sure to disable Custom CSS when troubleshooting issues.
 
-### Non-Beta Client
+### Steam Website Pages
 
-- There are many elements written in VGUI that you will not be able to theme with this.
-- As a result this feature is more useful for the Beta, as its client is entirely Web Based.
-
-### Beta Client
-
-- The Beta Client can no longer inject CSS into pages like the Steam Store. The Library/Chat/Overlay are fair game however.
+- The New UI can no longer inject CSS into pages like the Store/Community/Profiles/Etc. The Library/Chat/Overlay are fair game however.
 
 ## Overriding Theme Colors
 
@@ -39,8 +34,7 @@ Here is an example of overriding accent colors:
 
 ## Full List of CSS Variables
 
-- [Non-Beta](https://github.com/tkashkin/Adwaita-for-Steam/blob/master/extras/web/base/_root.css)
-- [Beta](https://github.com/Foldex/Adwaita-for-Steam/blob/beta/web/base/_root.css)
+[CSS Variables](https://github.com/tkashkin/Adwaita-for-Steam/blob/master/web/base/_root.css)
 
 ## Advanced Editing
 
