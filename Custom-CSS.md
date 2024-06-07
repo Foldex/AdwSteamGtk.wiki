@@ -23,18 +23,15 @@ Here is an example of overriding accent colors:
 ```css
 :root
 {
-	--accent: #FF0000;
-	--accent_bg: #FF0000;
-	--accent_disabled: #FF000080;
-	--accent_hover_bg: #FF000012;
-	--accent_active_bg: #FF000029;
-	--focusring: #FF000080;
+	--adw-accent-bg-rgb: 53, 132, 228;
+	--adw-accent-fg-rgb: 255, 255, 255;
+	--adw-accent-rgb: 120, 174, 237;
 }
 ```
 
 ## Full List of CSS Variables
 
-[CSS Variables](https://github.com/tkashkin/Adwaita-for-Steam/blob/master/adwaita/variants/base/_root.css)
+[CSS Variables](https://github.com/tkashkin/Adwaita-for-Steam/blob/master/adwaita/css/_root/colors.css)
 
 ## Advanced Editing
 
