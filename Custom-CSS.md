@@ -18,8 +18,6 @@ A number of color theme presets are provided already, but you may still wish to 
 
 Here is an example of overriding accent colors:
 
-- Keep in mind the format is `#RRGGBBAA`, you will likely want to leave the alpha channel `AA` alone if it exists.
-
 ```css
 :root
 {
